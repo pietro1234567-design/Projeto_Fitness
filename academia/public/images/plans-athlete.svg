@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 930" fill="none">
+  <defs>
+    <linearGradient id="scene" x1="322" y1="0" x2="1218" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34302D"/>
+      <stop offset=".54" stop-color="#201F1D"/>
+      <stop offset="1" stop-color="#171716"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="590" y1="332" x2="1190" y2="712" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9A17E"/>
+      <stop offset=".48" stop-color="#B96F56"/>
+      <stop offset="1" stop-color="#75483C"/>
+    </linearGradient>
+    <linearGradient id="top" x1="901" y1="286" x2="1187" y2="929" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45403C"/>
+      <stop offset="1" stop-color="#171716"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 600 -720 0 1024 308)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F07850" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#F07850" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .athlete-body {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: athlete-breathe 4.8s ease-in-out infinite;
+    }
+
+    .arm-left,
+    .arm-right {
+      transform-box: view-box;
+      transform-origin: 50% 50%;
+      animation: athlete-hold 4.8s ease-in-out infinite;
+    }
+
+    .arm-right {
+      animation-delay: -.35s;
+    }
+
+    @keyframes athlete-breathe {
+      0%,
+      100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes athlete-hold {
+      0%,
+      100% { translate: 0 0; }
+      50% { translate: 0 -3px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .athlete-body,
+      .arm-left,
+      .arm-right { animation: none; }
+    }
+  </style>
+  <path fill="url(#scene)" d="M0 0h1440v930H0z"/>
+  <path fill="url(#glow)" d="M0 0h1440v930H0z"/>
+  <path stroke="#fff" stroke-opacity=".06" d="M0 777h1440M0 833h1440M0 889h1440"/>
+  <path stroke="#fff" stroke-opacity=".045" d="M160 0v930m1120-930v930"/>
+  <ellipse cx="1044" cy="860" fill="#F07850" fill-opacity=".09" rx="300" ry="38"/>
+  <g class="arm-left">
+    <path fill="url(#skin)" d="M933 341c-43 13-84 39-116 78L635 629c-26 29-56 53-89 70l-67 34c-19 10-25 34-12 51 10 13 29 18 44 10l95-47c41-20 78-49 109-82l166-179 125-25-73-120Z"/>
+    <path fill="#E9A17E" d="M439 725c22-13 48-14 70-3l29 14c11 5 15 18 10 29-5 11-18 15-29 10l-31-14-36 20c-12 7-28 3-35-9-7-12-3-28 9-35l13-8Z"/>
+  </g>
+  <g class="arm-right">
+    <path fill="url(#skin)" d="M1091 334c49 8 94 32 126 71 31 37 47 84 47 133v124c0 25 14 48 36 61l34 20c19 11 25 36 13 54-12 18-36 23-55 12l-77-46c-40-24-64-67-64-114V546c0-23-8-45-24-62l-96-104 60-46Z"/>
+    <path fill="#E9A17E" d="M1308 718c18-11 41-11 60 0l38 23c13 8 17 25 9 38-8 13-25 17-38 9l-39-24-23 14c-13 8-30 4-38-9-8-13-4-30 9-38l22-13Z"/>
+  </g>
+  <g class="athlete-body">
+    <path fill="url(#top)" d="M914 290c35-30 80-47 128-47h34c47 0 90 18 123 49 34 31 54 74 59 120l30 268-26 250H824l43-267 1-250c0-48 17-92 46-123Z"/>
+    <path stroke="#fff" stroke-opacity=".14" stroke-width="3" d="m902 431 35 449m293-449-35 449"/>
+    <path fill="#292624" d="M993 292c18 20 42 30 69 30 29 0 54-11 73-32l36 57-105 133-108-130 35-58Z"/>
+    <path fill="#C77C60" d="M1009 214h107v101c0 31-24 56-54 56s-53-25-53-56V214Z"/>
+    <path fill="#C77C60" d="M982 141c0-70 42-113 108-113 65 0 107 44 107 113v77c0 70-45 117-107 117-63 0-108-47-108-117v-77Z"/>
+    <path fill="#1C1A19" d="M977 173c-17-79 22-150 101-164 64-12 119 23 140 83-39-13-73-35-99-66-25 39-73 71-130 81l-12 66Zm8 36c-21 7-32 31-24 54l15 38 12-29-3-63Zm217-4c20 8 30 32 21 54l-14 35-11-29 4-60Z"/>
+    <path fill="#D98D6C" d="M982 190c-19-9-24 8-17 26 5 13 13 20 24 18l-7-44Zm210 0c19-9 24 8 17 26-5 13-13 20-24 18l7-44Z"/>
+    <path stroke="#6B4037" stroke-linecap="round" stroke-width="5" d="M1023 195c9-7 21-7 30-1m40 0c9-6 21-6 30 1"/>
+    <path fill="#FFF2E8" d="M1027 207c7-8 18-8 25 0-7 9-18 9-25 0Zm39 0c7-8 18-8 25 0-7 9-18 9-25 0Z"/>
+    <circle cx="1040" cy="207" r="4" fill="#382723"/>
+    <circle cx="1078" cy="207" r="4" fill="#382723"/>
+    <circle cx="1041" cy="206" r="1.3" fill="#fff"/>
+    <circle cx="1079" cy="206" r="1.3" fill="#fff"/>
+    <path stroke="#9B5848" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m1058 212-5 30 8 3"/>
+    <path fill="#D47F69" fill-opacity=".4" d="M1007 238c11-8 24-8 34 0-9 10-25 11-34 0Zm63 0c10-8 23-8 34 0-9 11-25 10-34 0Z"/>
+    <path stroke="#783D3A" stroke-linecap="round" stroke-width="4" d="M1046 267c14 10 30 10 44 0"/>
+    <path stroke="#F4BEA0" stroke-linecap="round" stroke-opacity=".65" stroke-width="3" d="M1001 220c8 5 15 6 22 4m93-4c-8 5-15 6-22 4m-69 70c15 11 31 16 48 16"/>
+  </g>
+  <path fill="#F07850" fill-opacity=".8" d="M883 480h4v196h-4zM1210 479h4v198h-4z"/>
+  <circle cx="885" cy="480" r="7" fill="#F07850"/>
+  <circle cx="1212" cy="480" r="7" fill="#F07850"/>
+</svg>
